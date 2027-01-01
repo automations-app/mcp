@@ -6,6 +6,8 @@
 
 [Get started](https://app.automations.app/) · [Explore data sources](https://automations.app/data-sources/) · [Connect an AI agent](https://automations.app/ai-agents/) · [Compare plans](https://automations.app/pricing/)
 
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/bdf37980-43ac-4ee4-b45f-c5ddf1eb1c04" />
+
 ## What is Automations.app?
 
 Marketing teams often need to switch between analytics, search performance, website audits and campaign dashboards to answer a single question. Automations.app brings those workflows together in a workspace where authorized teammates can manage their connections and explore their marketing data.
